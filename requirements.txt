@@ -1,0 +1,6 @@
+streamlit
+streamlit-audiorec
+openai
+requests
+Pillow
+python-dotenv
